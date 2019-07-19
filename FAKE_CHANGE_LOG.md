@@ -62,3 +62,4 @@
 2019-07-17 17:29:20 +0000 - improve function
 2019-07-19 11:38:32 +0000 - refactor module
 2019-07-19 17:17:03 +0000 - refactor module
+2019-07-19 19:13:25 +0000 - update docs
